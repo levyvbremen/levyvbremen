@@ -13,7 +13,7 @@ Local lead intelligence platform with four AI agents (Scout, Mailer, Radar, Buil
 Educational web app for Dutch primary school kids. Five learning games with SQLite progress tracking. [Repo](https://github.com/levyvbremen/lerenland)
 
 **DoseCalc**  
-Medical dosage calculator for healthcare professionals. [Deep dive](https://github.com/levyvbremen/dosecalc-showcase)
+Insulin bolus calculator app for people living with type 1 diabetes. Personal ICR and ISF, food database for carb counting, calculation log, community for peer support. [Deep dive](https://github.com/levyvbremen/dosecalc-showcase)
 
 #### Stack I reach for
 Python, Flask, SQLite, vanilla JS, Anthropic API, OpenAI API.
